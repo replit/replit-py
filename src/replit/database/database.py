@@ -362,7 +362,7 @@ class ObservedList(abc.MutableSequence):
     def __imul__(self, rhs: Any) -> Any:
         self.value *= rhs
         self.on_mutate()
-        return self.value
+        return self
 
     def __eq__(self, rhs: Any) -> bool:
         return self.value == rhs
